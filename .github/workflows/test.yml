@@ -22,3 +22,12 @@ jobs:
         run: python -m unittest -v
       - name: Accuracy on the example listings
         run: python evaluate.py
+      - name: Docker image builds and serves the app
+        if: matrix.python-version == '3.12'
+        run: |
+          docker build -t scam-checker .
+          docker run -d -p 8080:8000 scam-checker
+          for i in $(seq 1 30); do curl -sf http://localhost:8080/ >/dev/null && break; sleep 2; done
+          curl -sf -X POST http://localhost:8080/api/check -H "Content-Type: application/json" \
+            -d '{"text": "Dear Candidate, pay registration fee Rs 499"}' | grep -q '"level":"high"' \
+            && echo "  container ok"
