@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Job Scam Checker</title>
+<style>
+  :root { --bg:#f7f7f5; --card:#fff; --ink:#1c1c1c; --muted:#666; --line:#ddd;
+          --high:#b42318; --medium:#b54708; --low:#067647; --accent:#1d4ed8; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#151515; --card:#1f1f1f; --ink:#eee; --muted:#aaa; --line:#333;
+            --high:#f97066; --medium:#fdb022; --low:#47cd89; --accent:#84adff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font:16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:24px 16px 64px; }
+  h1 { margin:0 0 4px; font-size:1.6rem; }
+  .sub { color:var(--muted); margin:0 0 20px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:18px; }
+  label { display:block; font-weight:600; margin:12px 0 4px; font-size:.92rem; }
+  .hint { font-weight:400; color:var(--muted); }
+  textarea, input { width:100%; padding:10px; border:1px solid var(--line); border-radius:8px;
+                    background:var(--bg); color:var(--ink); font:inherit; }
+  textarea { min-height:180px; resize:vertical; }
+  .row { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+  @media (max-width:560px) { .row { grid-template-columns:1fr; } }
+  button { margin-top:16px; padding:10px 18px; border:0; border-radius:8px;
+           background:var(--accent); color:#fff; font:inherit; font-weight:600; cursor:pointer; }
+  .result { margin-top:20px; }
+  .score { display:flex; align-items:baseline; gap:12px; margin-bottom:8px; }
+  .score b { font-size:2.4rem; line-height:1; }
+  .high { color:var(--high); } .medium { color:var(--medium); } .low { color:var(--low); }
+  .flag { border-top:1px solid var(--line); padding:10px 0; }
+  .flag h3 { margin:0; font-size:1rem; display:flex; justify-content:space-between; gap:8px; }
+  .flag p { margin:4px 0 0; color:var(--muted); }
+  .pts { font-weight:400; color:var(--muted); white-space:nowrap; }
+  .note { color:var(--muted); font-size:.9rem; margin-top:12px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Job Scam Checker</h1>
+  <p class="sub">Paste a job or internship listing. Every red flag is shown with the reason it was raised.</p>
+
+  <form method="post" class="card">
+    <label for="text">Listing text</label>
+    <textarea id="text" name="text" required placeholder="Paste the full message or job post here">{{ form.get('text', '') }}</textarea>
+
+    <div class="row">
+      <div>
+        <label for="website">Company website <span class="hint">(optional)</span></label>
+        <input id="website" name="website" placeholder="acme.com" value="{{ form.get('website', '') }}">
+      </div>
+      <div>
+        <label for="email">Sender email <span class="hint">(optional)</span></label>
+        <input id="email" name="email" placeholder="hr@acme.com" value="{{ form.get('email', '') }}">
+      </div>
+    </div>
+    <div class="row">
+      <div>
+        <label for="postings">Company's job postings <span class="hint">(optional)</span></label>
+        <input id="postings" name="postings" inputmode="numeric" value="{{ form.get('postings', '') }}">
+      </div>
+      <div>
+        <label for="hires">Company's hires <span class="hint">(optional)</span></label>
+        <input id="hires" name="hires" inputmode="numeric" value="{{ form.get('hires', '') }}">
+      </div>
+    </div>
+    <button type="submit">Check listing</button>
+  </form>
+
+  {% if result %}
+  <section class="card result">
+    <div class="score">
+      <b class="{{ result.level }}">{{ result.score }}</b>
+      <span class="{{ result.level }}"><strong>{{ result.level|upper }} RISK</strong></span>
+    </div>
+    {% if result.flags %}
+      {% for f in result.flags %}
+      <div class="flag">
+        <h3>{{ f.title }} <span class="pts">+{{ f.points }}</span></h3>
+        <p>{{ f.reason }}</p>
+      </div>
+      {% endfor %}
+    {% else %}
+      <p>No red flags found. That's a good sign, not a guarantee: still check the company's official careers page.</p>
+    {% endif %}
+    {% if result.unclear %}
+      <p class="note">This listing is in the unclear range: some warning signs, but not enough to call it a scam. Verify the company directly before sharing anything.</p>
+    {% endif %}
+  </section>
+  {% endif %}
+</main>
+</body>
+</html>

@@ -1,0 +1,147 @@
+[
+  {
+    "id": "scam-01", "label": "scam",
+    "note": "classic registration-fee internship",
+    "text": "Dear Candidate, Congratulations! You are shortlisted for the Work From Home Internship at Brightpath Solutions. No experience needed. Stipend Rs 45,000 per month. To confirm your seat, pay a registration fee of Rs 1,499 within 24 hours. Only 5 seats left!",
+    "website": "brightpathsolutions.com", "email": "hr.brightpath@gmail.com"
+  },
+  {
+    "id": "scam-02", "label": "scam",
+    "note": "task scam: like videos and get paid",
+    "text": "Part time job! Earn 3000 to 8000 daily. Simple online work: like and subscribe to YouTube videos. Just need a smartphone. Students and housewives can apply. Message on WhatsApp now.",
+    "website": "", "email": ""
+  },
+  {
+    "id": "scam-03", "label": "scam",
+    "note": "lookalike domain + KYC up front",
+    "text": "Hello Applicant, Thank you for applying to Zentrix Technologies for the Graduate Analyst role. Before scheduling your interview, please send scanned copies of your Aadhaar card, PAN card and a cancelled cheque to complete background verification.",
+    "website": "zentrixtech.com", "email": "careers@zentrixtech.in"
+  },
+  {
+    "id": "scam-04", "label": "scam",
+    "note": "unrealistic fresher pay + commission",
+    "text": "Freshers wanted! Earn Rs 5,000 per day as a Digital Marketing Associate. No fixed salary, earn per joining. Unlimited earning potential. Training provided. Anyone can apply.",
+    "website": "", "email": "growthteam.india@outlook.com"
+  },
+  {
+    "id": "scam-05", "label": "scam",
+    "note": "one-letter lookalike + laptop deposit",
+    "text": "Dear Selected Candidate, We are pleased to offer you the position of Junior Data Analyst at Nimbus Analytics. You will receive your company laptop after paying a refundable deposit of Rs 8,500. The amount is returned with your first salary.",
+    "website": "nimbusanalytics.com", "email": "offers@nimbusanalytlcs.com"
+  },
+  {
+    "id": "scam-06", "label": "scam",
+    "note": "data-entry scam with interview fee",
+    "text": "Data entry from home, typing work. Pay only. Interview charges Rs 350 must be paid via UPI before the call. Salary 25k/month. Limited slots available.",
+    "website": "", "email": ""
+  },
+  {
+    "id": "scam-07", "label": "scam",
+    "note": "fake job board employer: posts a lot, hires nobody",
+    "text": "Hiring Customer Support Executives. Work from home. Good salary. Apply now.",
+    "website": "", "email": "", "postings": 240, "hires": 3
+  },
+  {
+    "id": "scam-08", "label": "scam",
+    "note": "OTP request disguised as verification",
+    "text": "Hi Candidate, your profile is selected for the Amazon-style product reviewer role. Rate products online and earn per order. To activate your account, kindly share the OTP sent to your phone.",
+    "website": "", "email": "support@reviewjobsportal.co"
+  },
+  {
+    "id": "scam-09", "label": "scam",
+    "note": "well-written scam: buy equipment from 'our vendor' (no fee keywords)",
+    "text": "Hi Ankit, thanks for interviewing with Orbis Labs. We are happy to offer you the Remote Software Engineer role. Your onboarding coordinator will send a cheque so you can purchase your home-office equipment from our approved vendor; please forward the vendor the balance after your purchase.",
+    "website": "orbislabs.io", "email": "onboarding@orbislabs-hr.com"
+  },
+  {
+    "id": "scam-10", "label": "scam",
+    "note": "high pay, gmail, pressure",
+    "text": "Urgent hiring for Back Office Executive. 12th pass can apply. Salary Rs 85,000 per month. Joining today. Confirm by tonight.",
+    "website": "", "email": "backoffice.jobs2026@gmail.com"
+  },
+  {
+    "id": "scam-11", "label": "scam",
+    "note": "recruitment-fee 'placement agency'",
+    "text": "Guaranteed placement in top MNCs for freshers. Our placement partners hire within 7 days. One-time processing fee Rs 4,999 covers resume branding and interview scheduling.",
+    "website": "careerboostplacements.com", "email": "admissions@careerboostplacements.com"
+  },
+  {
+    "id": "scam-12", "label": "scam",
+    "note": "subtle: polite, realistic pay, only red flag is the bank detail request",
+    "text": "Hello Meera, we liked your profile for the Operations Intern role at Kestrel Logistics. You will help track shipments and prepare weekly reports in Excel. Stipend Rs 12,000 per month. To set up payroll before the interview, please email your bank account number and IFSC code.",
+    "website": "kestrellogistics.com", "email": "hr@kestrellogistics.com"
+  },
+
+  {
+    "id": "real-01", "label": "legit",
+    "note": "standard internship post",
+    "text": "Software Engineering Intern (6 months), Bengaluru. You will build features for our merchant dashboard in React and Python, write tests, and take part in code review. Requirements: pursuing B.Tech/B.E. in CS or related field, solid grasp of data structures, familiarity with Git. Stipend: Rs 30,000 per month. Apply via our careers page.",
+    "website": "https://www.ledgerlane.com", "email": "campus@ledgerlane.com"
+  },
+  {
+    "id": "real-02", "label": "legit",
+    "note": "graduate role, ATS subdomain",
+    "text": "Hi Rahul, thank you for applying for the Graduate Engineer Trainee position. We'd like to invite you to a 45-minute technical interview. Please choose a slot using the link in this email. Responsibilities in the role include maintaining CI pipelines and writing internal tools. Compensation: 7 LPA.",
+    "website": "https://careers.tarangsystems.com", "email": "recruiting@mail.tarangsystems.com"
+  },
+  {
+    "id": "real-03", "label": "legit",
+    "note": "HARD: small startup founder writing from gmail",
+    "text": "Hi Sneha, I'm the founder of a 4-person edtech startup. We're looking for a part-time content intern for 3 months to write practice questions for class 10 maths. You'll work with our curriculum lead and need strong algebra and clear writing. Stipend Rs 8,000 per month, remote. Happy to chat on a call this week.",
+    "website": "padhaipal.in", "email": "rohan.padhaipal@gmail.com"
+  },
+  {
+    "id": "real-04", "label": "legit",
+    "note": "HARD: recruiting agency, different domain",
+    "text": "Hello Karthik, I'm a recruiter at Talentbridge working on behalf of Veridian Health for a Data Analyst role (1-3 years experience). Responsibilities: building SQL reports and Power BI dashboards for hospital operations. Skills: SQL, Excel, Power BI. Budget 6-9 LPA. Let me know if you'd like to be considered.",
+    "website": "veridianhealth.com", "email": "karthik.s@talentbridge.co.in"
+  },
+  {
+    "id": "real-05", "label": "legit",
+    "note": "HARD: genuine deadline language",
+    "text": "Hi Aditi, congratulations on clearing all interview rounds for the Associate Product Analyst role. Please find your offer letter attached. Kindly confirm your acceptance within 7 days. Bank account details and PAN will be collected by HR after joining for payroll. Responsibilities and compensation are detailed in the letter.",
+    "website": "quillstack.com", "email": "people@quillstack.com"
+  },
+  {
+    "id": "real-06", "label": "legit",
+    "note": "senior role with high pay (not a fresher role)",
+    "text": "Staff Backend Engineer, 8+ years experience. You will lead the design of our ledger service and mentor a team of five. Requirements: distributed systems, Go or Java, Postgres. Compensation: Rs 4,50,000 per month plus equity.",
+    "website": "paytrail.io", "email": "talent@paytrail.io"
+  },
+  {
+    "id": "real-07", "label": "legit",
+    "note": "sales role with base + commission",
+    "text": "Inside Sales Associate (freshers welcome). Fixed salary of Rs 22,000 per month plus performance incentives. You will call inbound leads, run product demos and update the CRM. Skills: good spoken English and Hindi. Training provided for two weeks.",
+    "website": "crmnest.com", "email": "hiring@crmnest.com"
+  },
+  {
+    "id": "real-08", "label": "legit",
+    "note": "short campus-drive post but with skills",
+    "text": "Campus drive for 2026 batch: Associate Software Engineer. Skills: Java or Python, DBMS, OOP. Eligibility: 60% throughout. Package 4.5 LPA. Register through your placement cell.",
+    "website": "infobyteglobal.com", "email": "campus@infobyteglobal.com"
+  },
+  {
+    "id": "real-09", "label": "legit",
+    "note": "HARD: generic greeting from a real university mailing list",
+    "text": "Dear Student, the Training and Placement Cell has received an internship opening from Coralwave Networks for network support interns. Duties include monitoring network dashboards and documenting incidents. Stipend Rs 10,000 per month. Interested students should apply through the placement portal by 20 December.",
+    "website": "coralwave.net", "email": "placements@coralwave.net"
+  },
+  {
+    "id": "real-10", "label": "legit",
+    "note": "research internship",
+    "text": "Summer research internship in the NLP lab. You will help annotate datasets, run baseline experiments in PyTorch, and write a short report. Requirements: Python, basic machine learning coursework. A monthly stipend of Rs 15,000 is provided for 8 weeks.",
+    "website": "iitxyz.ac.in", "email": "nlplab@cse.iitxyz.ac.in"
+  },
+  {
+    "id": "real-11", "label": "legit",
+    "note": "company with many postings and plenty of hires",
+    "text": "Customer Success Associate. You will onboard new clients, answer product questions over chat and email, and track tickets in Zendesk. Requirements: graduate in any stream, clear written English. Salary Rs 25,000 per month.",
+    "website": "helpdeskhq.com", "email": "jobs@helpdeskhq.com", "postings": 60, "hires": 24
+  },
+  {
+    "id": "real-12", "label": "legit",
+    "note": "HARD: urgent hiring wording at a real clinic",
+    "text": "Urgent hiring: Front Desk Coordinator for our Pune clinic. Responsibilities: managing appointments, greeting patients, and handling billing software. Requirements: 1 year experience preferred, Marathi and English. Salary Rs 18,000 per month. Walk-in interviews Monday to Friday.",
+    "website": "sukhcare.in", "email": "admin@sukhcare.in"
+  }
+]
