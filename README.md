@@ -1,7 +1,5 @@
 # Job Scam Checker
 
-**Live demo:** _link coming once deployed_
-
 Paste an internship or job listing and get a **risk score (0–100)** plus a list
 of **red flags, each with the reason it was raised** and the text that triggered it.
 
